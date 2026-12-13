@@ -1,5 +1,5 @@
 {
-  "cash": 3899.5034813232396,
+  "cash": 436.22589019224324,
   "start_capital": 30000.0,
   "created": "2026-11-06",
   "strategy": {
@@ -19,20 +19,24 @@
   },
   "holdings": {
     "LAURUSLABS": {
-      "shares": 4,
+      "shares": 3,
       "avg_cost": 2340.0
     },
     "MCX": {
       "shares": 2,
       "avg_cost": 3528.0
     },
-    "BHEL": {
-      "shares": 23,
-      "avg_cost": 418.79998779296875
+    "LENSKART": {
+      "shares": 11,
+      "avg_cost": 716.1500244140625
+    },
+    "MAHABANK": {
+      "shares": 77,
+      "avg_cost": 107.16000366210938
     }
   },
-  "last_rebalance": "2026-11-06",
-  "value_at_rebalance": 29947.903200561523,
-  "last_cash_accrual": "2026-11-06",
+  "last_rebalance": "2026-12-11",
+  "value_at_rebalance": 32950.196440729356,
+  "last_cash_accrual": "2026-12-13",
   "halted_until": null
 }
